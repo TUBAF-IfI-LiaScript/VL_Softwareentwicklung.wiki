@@ -2,13 +2,13 @@ An dieser Stelle erfassen wir, welcher Teilnehmer wann für die Integration der 
 
 | Woche | Tag       | Verantwortliche Teilnehmer |
 |:----- | --------- | -------------------------- |
-| 2     | 14. April |                            |
+| 2     | 14. April | Sophia Bäuchrich, Karla Schöne                           |
 |       | 15. April |                            |
 | 3     | 21. April |                            |
-|       | 22. April |                            |
+|       | 22. April |  I4m4live, Snikker123                           |
 | 4     | 28. April |                            |
 |       | 29. April |                            |
-| 5     | 5. Mai    |                            |
+| 5     | 5. Mai    | Nethiri , Siobhan28                            |
 |       | 6. Mai    |                            |
 | 6     | 12. Mai   |                            |
 |       | 13. Mai   |                            |
@@ -18,7 +18,7 @@ An dieser Stelle erfassen wir, welcher Teilnehmer wann für die Integration der 
 |       | 27. Mai   |                            |
 | 9     | 2. Juni   |                            |
 |       | 3. Juni   |                            |
-| 10    | 9. Juni   |                            |
+| 10    | 9. Juni   |  NicoZumpe                          |
 |       | 10. Juni  |                            |
 | 11    | 16. Juni  |                            |
 |       | 17. Juni  |                            |
