@@ -37,13 +37,13 @@ Als Festkommazahl mit 24 Stellen also
 
 Rundungsfehler:
 
-2^{-25}+2^{-26}+... approx 0.000000095=9.5*10^{-8}
+2^{-25}+2^{-26}+... approx 0.000000095=9.5\*10^{-8}
 
 Effekt:
-Nach 100 Betriebsstunden 100*60*60*10=3.6*10^6
+Nach 100 Betriebsstunden 100\*60\*60\*10=3.6\*10^6
 ergibt sich als Fehler (Zeitdifferenz)
 
-9.5*10^{-8}\*3.6\*10^6=0.34 Sekunden
+9.5\*10^{-8}\*3.6\*10^6=0.34 Sekunden
 
 Scud-Geschwindigkeit 1.676 km/s=6034 km/h
 Scud in der Zeit ca. 0.57 km weiter.
