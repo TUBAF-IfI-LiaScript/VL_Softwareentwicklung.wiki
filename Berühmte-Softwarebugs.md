@@ -51,3 +51,17 @@ Damit ausserhalb der Reichweite des ``Aufspürsystems''
 der Patriot.
 
 Quelle: [Kleine BUGs, große GAUs: Softwarefehler](https://www5.in.tum.de/~huckle/bugs.html)
+
+# 3. Atomwaffen Gandhi
+
+Der als friedlich bekannte Inder __Mahatma__ __Gandhi__ ist im Spielefranchise __Civilization__ dafür bekannt,
+besonders gerne nukleare Waffen zu nutzen. 
+Diese Affinität ist einen Programmierfehler im ersten Teil zuzuordnen, in welchem der Agressionswert bestimmt, wie wahrscheinlich es ist, dass der Herrscher eine atomare Waffe benutzt.
+Gandhi startet dort mit einem Aggressionswert von `1`, jedoch bekommt jede Demokratie bei Spielstart `-2` Aggresionspunkte, was zu einem Wert von `-1` führt. Binär betrachtet entspricht das folgender 8 Bit Zahl:
+
+`1111 1111`
+
+Dieser Wert wird intern aber als ein __unsigned char__, also wie eine 8 Bit vorzeichenlosen Ganzzahl behandelt.
+Dies führt dazu, dass nicht eine `-1` gelesen wird, sondern der Maximalwert dieses Datentyps `255`.
+
+Quelle: [Atombombe von Gandhi](https://www.spieletipps.de/n_35973/)
