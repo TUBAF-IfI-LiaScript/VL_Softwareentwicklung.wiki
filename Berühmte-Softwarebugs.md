@@ -76,3 +76,11 @@ Weiterhin wird für Fehler in der Konfiguration eine 8bit-Variable inkrementiert
 
 Quellen: [Hauptseminar Prof. Huckle - Therac-25 (TU München)](https://www5.in.tum.de/lehre/seminare/semsoft/unterlagen_02/therac/website/index.html#Raum),
 [Pfeifer, Martin. Berühmt berüchtigte Softwarefehler. Therac-25.](https://formal.iti.kit.edu/~beckert/teaching/Seminar-Softwarefehler-SS03/Ausarbeitungen/pfeifer.pdf)
+
+# 5. Windows Calculator
+
+Rundungsfehler gehören zu den wohl häufigsten Bugs in der Softwareentwicklung. Selbst weltberühmte Software wie das __Windows OS__ sind vor solchen Fehlern nicht sicher. Fehlerhaft waren hier die aus der Operation des Wurzel-Ziehens resultierenden `Floats`, die in weiteren Berechnungen aufgrund des auftretenden Rundungsfehlers nicht die zu erwartenden Ergebnisse lieferten. 
+
+*Leider lässt sich der Bug auf aktuellen Windows-Versionen nicht mehr reproduzieren, aber wer ein älteres System besitzt sollte den Bug schnell nachvollziehen können.*
+
+Quelle: [Famous Bugs](https://medium.com/swlh/some-of-the-most-famous-bugs-in-software-history-bb16a2ee3f8e) 
