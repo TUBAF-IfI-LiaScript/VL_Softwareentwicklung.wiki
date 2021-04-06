@@ -84,3 +84,16 @@ Rundungsfehler gehören zu den wohl häufigsten Bugs in der Softwareentwicklung.
 *Leider lässt sich der Bug auf aktuellen Windows-Versionen nicht mehr reproduzieren, aber wer ein älteres System besitzt sollte den Bug schnell nachvollziehen können.*
 
 Quelle: [Famous Bugs](https://medium.com/swlh/some-of-the-most-famous-bugs-in-software-history-bb16a2ee3f8e) 
+
+# 6. Beim Aktienhandel verzockt
+
+Die Wall-Street-Firma Knight Capital setzte 2012 durch den Einsatz einer neuen Handels-Software in Rekordzeit die eigene Existenz aufs Spiel.
+
+![Image of Knight Capital](https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Knight_Capital_Group_logo.svg/1200px-Knight_Capital_Group_logo.svg.png)
+Quelle: https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Knight_Capital_Group_logo.svg/1200px-Knight_Capital_Group_logo.svg.png
+
+**45 Minuten** ließ Knight Capital eine neue Computersoftware mit Aktien zocken. Danach war die Aktienhandels-Firma um **440 Millionen US-Dollar** (359 Millionen Euro) ärmer. Das Geld gehört jetzt anderen Leuten, Knight Capital kämpft ums Überleben. 440 Millionen Dollar sind deutlich mehr, als der im jüngsten Quartal erzielte Umsatz von 289 Millionen Dollar. Der Vorfall wird in den USA in Anspielung an eine Horrorfilm-Reihe als **"Knightmare on Wall Street"** (Nightmare = Alptraum, Anm.) bezeichnet.
+
+Bei dem umstrittenen hochfrequenten Handel (High Frequency Trading) werden Wertpapiere in extrem schneller Folge ge- und wieder verkauft. Das Tempo kann nur von automatischen Systemen gehalten werden. Ein solches neues, fehlerhaftes System ist laut Knight Capital an dem Debakel schuld. Der neue Algorithmus soll tausende Aufträge in die Handelssysteme der New Yorker Börse NYSE eingespeist haben, die weit vom ansonsten herrschenden Marktpreis abwichen. Etwa 150 Papiere sollen betroffen gewesen sein.
+
+Quelle: [heise online](https://www.heise.de/newsticker/meldung/Aktienhandels-Software-verzockt-440-Millionen-Dollar-in-45-Minuten-1660142.html)
