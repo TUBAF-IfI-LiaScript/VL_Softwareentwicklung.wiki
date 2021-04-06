@@ -65,3 +65,14 @@ Dieser Wert wird intern aber als ein __unsigned char__, also wie eine 8 Bit vorz
 Dies führt dazu, dass nicht eine `-1` gelesen wird, sondern der Maximalwert dieses Datentyps `255`.
 
 Quelle: [Atombombe von Gandhi](https://www.spieletipps.de/n_35973/)
+
+# 4. Linearbeschleuniger in Krebstherapie
+
+Der Therac-25 der Firma Atomic Energy of Canada Limited ist ein Linearbeschleuniger, der Röntgenstrahlen mit 25 MeV oder Elektronenstrahlen zur Behandlung von Tumoren erzeugen konnte. Er wurde von 1985 bis 1987 eingesetzt. In der Therac-Serie war der Therac-25 das erste Modell, bei dem die Konfiguration des Beschleunigers komplett an einem Computer und nicht mehr am Gerät erfolgte. Außerdem gab es keine hardwarebasierten Sicherheitssysteme. 
+
+Im Röntgenmodus muss zusätzlich eine Bleiplatte in den Strahlengang eingeführt werden, für eine optimale Ausbeute muss die einstrahlende Energie ca. 100 mal höher sein. Befand sich diese Bleiplatte nicht im Strahlengang, konnte die Strahlenüberdosis bis zum Tod führen. Insgesamt kam es zu 6 Unfällen in Folge von Softwarebugs und menschlichem Fehlverhalten. Unter anderem wurden bei Komplettierung der Behandlungseinstellungen am PC eventuelle Korrekturen bei Fehleingaben nicht registriert, da zwischen den einzelnen Subroutinen eine Race-Condition eintreten konnte.
+
+Weiterhin wird für Fehler in der Konfiguration eine 8bit-Variable inkrementiert. Kommt es zu einem Overflow, ist der Wert der Variable gleich 0 und es wird kein Fehler registriert.
+
+Quellen: [Hauptseminar Prof. Huckle - Therac-25 (TU München)](https://www5.in.tum.de/lehre/seminare/semsoft/unterlagen_02/therac/website/index.html#Raum),
+[Pfeifer, Martin. Berühmt berüchtigte Softwarefehler. Therac-25.](https://formal.iti.kit.edu/~beckert/teaching/Seminar-Softwarefehler-SS03/Ausarbeitungen/pfeifer.pdf)
