@@ -1,4 +1,4 @@
-# 1. Übersicht
+# Übersicht
 
 ## Luft- und Raumfahrt
 
