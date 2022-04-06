@@ -140,3 +140,9 @@ P_M_DERIVE(T_ALG.E_BH) := UC_16S_EN_16NS (TDB.T_ENTIER_16S ((1.0/C_M_LSB_BH) * G
 ```
 
 Quelle: [Wikipedia](https://de.wikipedia.org/wiki/Ariane_V88#Einzelnachweise)
+
+## 8. Netzausfall bei AT&T
+
+Am 15. Januar 1990 konnten 70 Millionen von 138 Millionen Ferngesprächen innerhalb der USA neun Stunden lang nicht vermittelt werden. Der Schaden bei AT&T wurde auf 75 Millionen US-Doller geschätzt, ohne Folgeschäden einzubeziehen. Auslöser dieser Kettenreaktion war der Reset-Modus der New Yorker Schaltzentrale nach einer Fehlfunktion. Diese wiederum war durch einen falsch gesetzten ```break``` in der Fehlerbehandlungsroutine bedingt, der durch ein Softwareupdate vier Wochen zuvor in das gesamte System aufgenommen wurde. Er blieb in der Testroutine unerkannt, da die Break-Anweisung innerhalb einer If-Anweisung ausgeführt werden sollte, deren Bedingung während des Testens jedoch nie erfüllt war. 
+
+Quellen: [Universität Koblenz](https://formal.kastel.kit.edu/~beckert/teaching/Seminar-Softwarefehler-SS03/Ausarbeitungen/sesterhenn.pdf), [t-online](https://www.t-online.de/digital/hardware/id_13047862/platz-9-netzausfall-bei-at-t-1990-.html)
