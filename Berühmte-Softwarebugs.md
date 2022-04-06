@@ -139,4 +139,4 @@ Die Codezeile, die zum Fehler führte, lautete wie folgt:
 P_M_DERIVE(T_ALG.E_BH) := UC_16S_EN_16NS (TDB.T_ENTIER_16S ((1.0/C_M_LSB_BH) * G_M_INFO_DERIVE(T_ALG.E_BH)))
 ```
 
-Quelle: Wikipedia
+Quelle: [Wikipedia](https://de.wikipedia.org/wiki/Ariane_V88#Einzelnachweise)
