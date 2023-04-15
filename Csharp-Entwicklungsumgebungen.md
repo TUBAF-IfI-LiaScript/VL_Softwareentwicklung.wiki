@@ -16,3 +16,6 @@ Es existiert auch eine Installationsanleitung im Opal-Kurs.
 
 ## Integrated Development Enviroment (IDE) ##
 
+### Eclipse
+
+Eclipse ist eine open-source Entwicklungsumgebung für die Programmierung Software in verschiedenen Programmiersprachen oder Targets. Ursprünglich wurde Eclipse als integrierte Entwicklungsumgebung Java genutzt, aber mittlerweile wird es wegen seiner Erweiterbarkeit auch für viele andere Entwicklungsaufgaben (unter anderem für [Csharp](https://www.eclipse.org/community/eclipse_newsletter/2017/august/article3.php)) eingesetzt. Für Eclipse gibt es eine Vielzahl sowohl quelloffener als auch kommerzieller Erweiterungen.
