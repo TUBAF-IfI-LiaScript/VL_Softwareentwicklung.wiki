@@ -14,3 +14,12 @@ werden. Programme aus der damaligen Zeit würden jedoch **00** als **1900** inte
 - ...
 
 [Das-Jahr-2000-Problem](https://de.wikipedia.org/wiki/Jahr-2000-Problem)
+
+## 2. "NULL"-Kennzeichen
+![Auto mit "NULL" als Kennzeichen](https://www.golem.de/1908/143211-205569-205568_rc.jpg)
+
+Quelle: [Wikipedia](https://de.wikipedia.org/wiki/Liste_von_Programmfehlerbeispielen#Verkehr) und [Golem.de](https://www.golem.de/news/wunschkennzeichen-warum-null-kein-gutes-nummernschild-ist-1908-143211.html)
+
+Sicherheitsexperte Joseph Tartaro versuchte 2016 bei der kalifornischen Verkehrsbehörde "DMV" ein neues Wunschkennzeichen für sein Auto zu wählen. Spaßeshalber trug er daher "NULL" ein, was in diversen Programmier- und Datenbanksprachen für die Abwesenheit eines Wertes steht. Überraschenderweise ließ sich dieses Nummernschild tatsächlich problemlos eintragen, was Tartaro zunächst freute, da er vermutete, dass sein Auto nun ein "quasi unsichtbares" Kennzeichen besaß.
+
+2017 ließ sich dieser Eintrag nicht mehr erneuern, und als Tartaro 2018 fälschlicherweise einen Strafzettel fürs Falschparken zugestellt bekam, den er ohne zu zögern bezahlte, verknüpfte das dahinterstehende Inkassounternehmen schließlich die Fälle, in denen kein Kennzeichen registriert wurde (oder vergessen wurde, zu registrieren) mit Tartaros Kennzeichen, weil diese in der Datenbank unter "NULL" liefen. So summierten sich bei Tartaro, der keines der Vergehen begangen hatte, Forderungen im Wert von über 12.000 US-Dollar.
