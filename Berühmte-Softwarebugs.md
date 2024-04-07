@@ -30,7 +30,7 @@ Sicherheitsexperte Joseph Tartaro versuchte 2016 bei der kalifornischen Verkehrs
 
 ## 3. Der Fall: Therac-25
 
-Das Therac-25 war ein Medizinstrahlentherapiegerät, das in den 1980er Jahren entwickelt wurde, um Leben zu retten und die Behandlung von Krebs zu revolutionieren. Doch trotz seiner bahnbrechenden Technologie führten Softwarefehler und Fahrlässigkeit bei der Fehlersuche zwischen den Jahren 1985 und 1987 zu ganzen drei Todesfällen
+Der Therac-25 war ein Medizinstrahlentherapiegerät, welcher in den 1980er Jahren entwickelt wurde. Doch trotz seiner bahnbrechenden Technologie führten Softwarefehler und Fahrlässigkeit bei der Fehlersuche zwischen den Jahren 1985 und 1987 zu ganzen drei Todesfällen
 
 ### Die Funktionsweise des Therac-25
 
