@@ -67,10 +67,10 @@ Die tragischen Vorfälle des Therac-25 verdeutlichen die verheerenden Folgen von
 Therac-25
 
 **Quellen:**
->[Pfeifer, M. (2017). Berühmt berüchtigte Softwarefehler. Seminar, Universität Koblenz.](https://formal.kastel.kit.edu/~beckert/teaching/Seminar-Softwarefehler-SS03/Ausarbeitungen/pfeifer.pdf) 
+>[1] [Pfeifer, M. (2017). Berühmt berüchtigte Softwarefehler. Seminar, Universität Koblenz.](https://formal.kastel.kit.edu/~beckert/teaching/Seminar-Softwarefehler-SS03/Ausarbeitungen/pfeifer.pdf)<br>
+>[2] [Leveson, N. G., & Turner, C. S. (1993). An investigation of the Therac-25 accidents. Computer, 26(7), 18-41.](https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/therac25.pdf)<br>
+>[3] [Wikipedia.org](https://de.wikipedia.org/wiki/Therac-25) 
 >
->[Leveson, N. G., & Turner, C. S. (1993). An investigation of the Therac-25 accidents. Computer, 26(7), 18-41.](https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/therac25.pdf)
->
->[Wikipedia.org](https://de.wikipedia.org/wiki/Therac-25) 
+>*<p style="font-size: 0.25rem; opacity: 0.6;">Für die Umsetzung des 3. Abschnitts wurde <a href="https://obsidian.md">Obsidian</a> als Editor verwendet.</p>*
 
 ---
