@@ -47,19 +47,14 @@ Benutzeroberfläche des Therac-25
 
 #### 3.2.1 Der Texas-Bug
 
-* Ein Fehler in der Dateneingabe ermöglichte es, dass falsche Daten gespeichert wurden, ohne dass dies erkannt wurde.
-* Dies führte zu einer 100-fachen Überdosis, da der Modus und die Intensität der Bestrahlung nicht korrekt eingestellt wurden.
+Der Behandlungsmonitor (Treat) steuerte Programmphasen in acht Subroutinen. Eine bestimmte Daten-Subroutine (Datent) kommunizierte mit dem Keyboard Handler und dem System. 
+Nun verhinderte ein spezieller Fehler im Keyboard Handler die Erfassung von Änderungen des Benutzers nach einer zeitlichen Verzögerung. Ein sogenannter Mode/Energy Offset wurde nicht korrekt erfasst, da das System nach acht Sekunden keine Änderungen mehr registrierte. Stellte 
 
 #### 3.2.2 Der Washington-Bug
 
-* Ein Fehler bei der Überprüfung der Geräteposition erlaubte es, dass eine Bestrahlung mit falscher Intensität durchgeführt wurde.
-* Dies führte zu einer Überdosis, die den Patienten schwer verletzte.
+Beim Therac-25 gab es die Möglichkeit, den Patienten präzise zu positionieren. Während der Setup-Test-Routine wurde eine Variable inkrementiert, um die Stellung des Gerätes zu verifizieren. Das Problem war, dass diese Variable bei jedem 256. Aufruf zurückgesetzt wurde, was zu Fehlfunktionen führte und die Bestrahlung auslöste, obwohl der Drehteller nicht korrekt positioniert war. Gab man fälschlicherweise eine falsche Strahlenart ein und korrigierte diese dann später, wurde die Änderung nicht registriert und mit der zuerst eingestellten Strahlenart therapiert. 
 
-### 3.3 Die tragischen Vorfälle
-
-In den späten 1980er Jahren traten mehrere Vorfälle auf, bei denen Patienten während der Behandlung mit dem Therac-25 schwer verletzt wurden, drei davon sogar tödlich. Die Ursache für diese Überdosierungen wurde auf die zuvor beschriebenen Softwarefehler zurückgeführt, die es dem Gerät ermöglichten, Strahlung in den Hochdosismodus zu schalten, ohne die erforderlichen Sicherheitsüberprüfungen durchzuführen.
-
-### 3.4 Die Folgen und Lehren
+### 3.3 Die Folgen und Lehren
 
 Die tragischen Vorfälle des Therac-25 verdeutlichen die verheerenden Folgen von Softwarefehlern und mangelnder Sicherheitsüberprüfungen im Allgemeinen und ganz spezifisch bei medizinischen Geräten. Sie führten zu einer dringenden Neuausrichtung der Sicherheitsstandards für medizinische Geräte und ihrer Software. Der Fall hat die Aufmerksamkeit auf die Notwendigkeit gelenkt, strenge Regulierungen und Überwachungsmechanismen zu etablieren, um ähnliche Vorfälle in Zukunft zu verhindern.
 
