@@ -40,7 +40,7 @@ durch einen Drehteller gebündelt werden. Dadurch war eine viel höhere Energie 
 
 ### 3.2 Die Softwarefehler
 
-Die Postitionierung des Drehtellers erfolgte beim Therac-25 computergesteuert. Die Software wurde von einem einzigen, unbekannten Programmierer ohne ausreichende Dokumentation entwickelt, war in `PDP-11 Assembler` geschrieben und lief auf einem eigenen Standalone-Echtzeit-Betriebssystem. 
+Die Positionierung des Drehtellers erfolgte beim Therac-25 computergesteuert. Die Software wurde von einem einzigen, unbekannten Programmierer ohne ausreichende Dokumentation entwickelt, war in `PDP-11 Assembler` geschrieben und lief auf einem eigenen Standalone-Echtzeit-Betriebssystem. 
 
 ![Therac-25 Benutzeroberfläche](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Therac25_Interface.png/440px-Therac25_Interface.png)<br/>
 Benutzeroberfläche des Therac-25
@@ -66,6 +66,6 @@ Therac-25
 >[2] [Leveson, N. G., & Turner, C. S. (1993). An investigation of the Therac-25 accidents. Computer, 26(7), 18-41.](https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/therac25.pdf)<br>
 >[3] [Wikipedia.org](https://de.wikipedia.org/wiki/Therac-25) 
 >
->*<p style="font-size: 0.25rem; opacity: 0.6;">Für die Umsetzung des 3. Abschnitts wurde <a href="https://obsidian.md">Obsidian</a> als Editor verwendet.</p>*
+>*<p>Für die Umsetzung des 3. Abschnitts wurde <a href="https://obsidian.md">Obsidian</a> als Editor verwendet.</p>*
 
 ---
