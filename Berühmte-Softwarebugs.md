@@ -72,3 +72,5 @@ Therac-25
 >[Leveson, N. G., & Turner, C. S. (1993). An investigation of the Therac-25 accidents. Computer, 26(7), 18-41.](https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/therac25.pdf)
 >
 >[Wikipedia.org](https://de.wikipedia.org/wiki/Therac-25) 
+
+---
