@@ -32,34 +32,34 @@ Sicherheitsexperte Joseph Tartaro versuchte 2016 bei der kalifornischen Verkehrs
 
 Der Therac-25 war ein Medizinstrahlentherapiegerät, welcher in den 1980er Jahren entwickelt wurde. Doch trotz seiner bahnbrechenden Technologie führten Softwarefehler und Fahrlässigkeit bei der Fehlersuche zwischen den Jahren 1985 und 1987 zu ganzen drei Todesfällen
 
-### Die Funktionsweise des Therac-25
+### 3.1 Die Funktionsweise des Therac-25
 
 Beim Therac-25 handelt es sich um einen Linearbeschleuniger zur Bestrahlung von Tumoren. Seine Funktionsweise basierte auf der Erzeugung und Fokussierung von hochenergetischer Strahlung, durch entweder Elektronenstrahlen oder Photonen (Röntgenstrahlen), um Krebszellen zu zerstören.
 	Um tiefer gelegenes Gewebe zu bestrahlen, musste die Energie durch eine Bleiplatte bzw. 
 durch einen Drehteller gebündelt werden. Dadurch war eine viel höhere Energie erforderlich, etwa das 100-fache, um die Platte zu durchdringen. Die korrekte Positionierung des Drehtellers zwischen dem Gerät und dem Patienten war entscheidend, um sicherzustellen, dass die Strahlung nur das beabsichtigte Gewebe traf und keine Schäden an benachbarten Geweben verursachte. 
 
-### Die Softwarefehler
+### 3.2 Die Softwarefehler
 
 Die Postitionierung des Drehtellers erfolgte beim Therac-25 computergesteuert. Die Software wurde von einem einzigen, unbekannten Programmierer ohne ausreichende Dokumentation entwickelt, war in `PDP-11 Assembler` geschrieben und lief auf einem eigenen Standalone-Echtzeit-Betriebssystem. 
 
 ![Therac-25 Benutzeroberfläche](https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Therac25_Interface.png/440px-Therac25_Interface.png)<br/>
 Benutzeroberfläche des Therac-25
 
-#### Der Texas-Bug
+#### 3.2.1 Der Texas-Bug
 
 * Ein Fehler in der Dateneingabe ermöglichte es, dass falsche Daten gespeichert wurden, ohne dass dies erkannt wurde.
 * Dies führte zu einer 100-fachen Überdosis, da der Modus und die Intensität der Bestrahlung nicht korrekt eingestellt wurden.
 
-#### Der Washington-Bug
+#### 3.2.2 Der Washington-Bug
 
 * Ein Fehler bei der Überprüfung der Geräteposition erlaubte es, dass eine Bestrahlung mit falscher Intensität durchgeführt wurde.
 * Dies führte zu einer Überdosis, die den Patienten schwer verletzte.
 
-### Die tragischen Vorfälle
+### 3.3 Die tragischen Vorfälle
 
 In den späten 1980er Jahren traten mehrere Vorfälle auf, bei denen Patienten während der Behandlung mit dem Therac-25 schwer verletzt wurden, drei davon sogar tödlich. Die Ursache für diese Überdosierungen wurde auf die zuvor beschriebenen Softwarefehler zurückgeführt, die es dem Gerät ermöglichten, Strahlung in den Hochdosismodus zu schalten, ohne die erforderlichen Sicherheitsüberprüfungen durchzuführen.
 
-### Die Folgen und Lehren
+### 3.4 Die Folgen und Lehren
 
 Die tragischen Vorfälle des Therac-25 verdeutlichen die verheerenden Folgen von Softwarefehlern und mangelnder Sicherheitsüberprüfungen im Allgemeinen und ganz spezifisch bei medizinischen Geräten. Sie führten zu einer dringenden Neuausrichtung der Sicherheitsstandards für medizinische Geräte und ihrer Software. Der Fall hat die Aufmerksamkeit auf die Notwendigkeit gelenkt, strenge Regulierungen und Überwachungsmechanismen zu etablieren, um ähnliche Vorfälle in Zukunft zu verhindern.
 
