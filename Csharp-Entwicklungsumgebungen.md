@@ -10,4 +10,8 @@
 
 ### Eclipse
 
+### JetBrains Rider (kostenlos für Studenten)
+
+### Visual Studio
+
 ...
